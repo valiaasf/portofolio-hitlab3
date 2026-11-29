@@ -929,8 +929,7 @@ textarea.form-input {
    disentuh/difokus. Butuh tabindex="0" pada .project-card di HTML. */
 @media (hover: none) {
   .project-card {
-    filter: none;
-    transform: none;
+    
   }
 
   .project-info {
